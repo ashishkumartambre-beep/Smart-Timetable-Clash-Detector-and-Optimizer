@@ -1,0 +1,6 @@
+{
+  "name": "Smart Timetable Clash Detector and Optimizer",
+  "description": "Detect faculty, classroom, and student-batch timetable clashes and automatically apply conflict-free schedule optimizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
